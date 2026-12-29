@@ -2,8 +2,7 @@
 
 **ReziPlace (ريزيبلاص)** هو تطبيق مغربي ذكي ومجاني 100% يهدف إلى رقمنة الخدمات اليومية وتسهيل حياة المواطنين والتجار والمهنيين في جميع المدن المغربية.
 
-🌐 **الموقع الرسمي للتطبيق:** [https://github.io](https://casacasablz10-sketch.github.io/Reziplace/
-)
+🌐 **الموقع الرسمي للتطبيق:** [ReziPlace Morocco - الموقع الرسمي](index.html)
 
 ---
 
@@ -21,7 +20,7 @@
 * Localisation rapide des pharmacies de garde au Maroc.
 * Découverte des mosquées et services publics à proximité.
 
-🔗 **Site officiel & Politique de confidentialité :** [https://github.io](https://github.io)
+🔗 **Site officiel & Politique de confidentialité :** [Accéder au site officiel ReziPlace](index.html)
 
 ---
 *Developed by **ABDO BLZ** © 2026 ReziPlace Morocco*
